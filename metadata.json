@@ -1,0 +1,6 @@
+{
+  "name": "API.SA - Sistema de Avaliação",
+  "description": "Sistema de avaliação de estudantes para o SENAI, permitindo o registro de avaliações e respostas detalhadas.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
